@@ -1,0 +1,16 @@
+// Program to Find the Greatest of Three Numbers Using Ternary Operator
+
+#include <stdio.h>
+
+int main()
+{
+    int a, b, c, greatest;
+
+    scanf("%d %d %d", &a, &b, &c);
+
+    greatest = (a > b) ? ((a > c) ? a : c) : ((b > c) ? b : c);
+
+    printf("Greatest number = %d", greatest);
+
+    return 0;
+}
